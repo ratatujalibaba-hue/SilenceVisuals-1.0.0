@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "silencevisuals",
+	"version": "${version}",
+	"name": "SilenceVisuals",
+	"description": "Sci-Fi visual PvP toolkit in the SilenceFreaks style.",
+	"authors": [
+		"armani"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"ru.armani.silencevisuals.SilenceVisualsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "silencevisuals.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "ru.armani.silencevisuals.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ClientPlayerInteractionManagerMixin",
+		"GameRendererMixin",
+		"InGameHudMixin",
+		"MinecraftClientAccessor",
+		"SoundSystemMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
